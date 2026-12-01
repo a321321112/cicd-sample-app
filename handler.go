@@ -13,6 +13,7 @@ func handleRoot(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
+// hello
 // handleHealth returns the health status of the service.
 func handleHealth(w http.ResponseWriter, r *http.Request) {
 	writeJSON(w, "health", map[string]string{
